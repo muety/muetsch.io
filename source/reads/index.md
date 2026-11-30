@@ -26,6 +26,11 @@ This article perfectly describes what I've been thinking recently and how I'm fe
 
 **Topics:** Software, AI.
 
+### [Why I Resist Generative "AI"](https://estherweidauer.com/articles/why-resist-generative-ai.html)
+Another one on the potential dangers of AI, featuring a collection of the most common "pro-AI" claims, potentials harms (on the environment, politics and economy). The article is quite opinionated and a bit "drastic" here and there, but generally I agree with many of the points being made there. What stuck with me most is (a) the parallels between AI and modern facets of fascism as well as what the author refers to as "epistemological" harms – the negative feedback loop that results in continuous degradation of the quality of information and collective kowledge on the internet (and in general). Again, I'd like to refer to [my take on generative AI](statement-about-generative-ai.html) here.
+
+**Topics:** Software, AI.
+
 ### [Working in Public – Nadia Eghbal](https://books.google.de/books/about/Working_in_Public.html?id=zxjBEAAAQBAJ&redir_esc=y)
 This book is a great deep dive into the world of open source software. It covers everything from the history of open source (from the early "free software" movement at Berkely to a "sharing is the default" culture nowadays), its economical meaning, the intrinsic motivation of contributors and maintainers, different organizational concepts and styles behind big projects to philosophical aspects like increasing inequalities between the value provided by FOSS and the financial funding it receives. On the one hand, the author does great at printing the "bigger picture", while, on the other hand, some parts of the book go super technical. What I particularly liked are the many very specific, in-depth examples from various well-known projects (including Linux, Rust, Node.js, Webpack, the npm ecosystem, ...).
 
