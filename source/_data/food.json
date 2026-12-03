@@ -1,5 +1,11 @@
 [
     {
+        "date": "2026-12-03",
+        "image": "/images/foodpics-pecan-cream-pie.webp",
+        "title": "Pecan cream pie",
+        "type": "vegan"
+    },
+    {
         "date": "2026-11-27",
         "image": "/images/foodpics-pumpkin-bbq-jackfruit.webp",
         "title": "Baked pumpkin with pulled BBQ jackfruit",
