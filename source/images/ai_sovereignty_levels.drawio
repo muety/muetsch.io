@@ -1,0 +1,25 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="MeehpEKPdpjeOafRBlYx">
+    <mxGraphModel dx="2265" dy="1310" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cRPICjNqyNm8Cc627F0m-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#1D1F21;fontColor=#FFFFFF;" value="" vertex="1">
+          <mxGeometry height="685" width="790" x="-405" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cRPICjNqyNm8Cc627F0m-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fontFamily=Roboto Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRoboto%2BMono;verticalAlign=top;sketch=1;curveFitting=1;jiggle=2;fillColor=none;strokeColor=#D5E8D4;strokeWidth=2;fontColor=#FFFFFF;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;br&gt;&lt;b&gt;L1: Big tech, closed weights&lt;/b&gt;&lt;br&gt;&lt;/font&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(OpenAI, Anthropic, ...)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="580" width="580" x="-300" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="cRPICjNqyNm8Cc627F0m-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fontFamily=Roboto Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRoboto%2BMono;verticalAlign=top;spacingTop=18;sketch=1;curveFitting=1;jiggle=2;fillColor=none;strokeColor=#D5E8D4;strokeWidth=2;fontColor=#FFFFFF;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;L2: Non-EU open-weights&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="430" width="430" x="-225" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="cRPICjNqyNm8Cc627F0m-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fontFamily=Roboto Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRoboto%2BMono;verticalAlign=top;fontSize=16;fontStyle=1;spacingTop=3;sketch=1;curveFitting=1;jiggle=2;fillColor=none;strokeColor=#D5E8D4;strokeWidth=2;fontColor=#FFFFFF;" value="L3:&lt;br&gt;EU-hosted inference" vertex="1">
+          <mxGeometry height="310" width="310" x="-165" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="cRPICjNqyNm8Cc627F0m-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fontFamily=Roboto Mono;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRoboto%2BMono;verticalAlign=middle;sketch=1;curveFitting=1;jiggle=2;fillColor=none;strokeColor=#D5E8D4;strokeWidth=2;fontColor=#FFFFFF;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;L4: Full local&lt;/b&gt;&lt;br&gt;&lt;/font&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(self-hosted, own hardware)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="210" width="210" x="-115" y="390" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
