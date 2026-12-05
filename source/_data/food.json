@@ -1,5 +1,11 @@
 [
     {
+        "date": "2026-12-04",
+        "image": "/images/foodpics-pumpkin-macncheese.webp",
+        "title": "Pumpkin Mac'n'Cheese",
+        "type": "vegan"
+    },
+    {
         "date": "2026-12-03",
         "image": "/images/foodpics-pecan-cream-pie.webp",
         "title": "Pecan cream pie",
