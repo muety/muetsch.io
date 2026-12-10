@@ -1,5 +1,17 @@
 [
     {
+        "date": "2026-12-10",
+        "image": "/images/foodpics-black-lime-tofu.webp",
+        "title": "Black lime tofu",
+        "type": "vegan"
+    },
+    {
+        "date": "2026-12-09",
+        "image": "/images/foodpics-obwarzanki.webp",
+        "title": "Obwarzanki (Polish bagels)",
+        "type": "vegan"
+    },
+    {
         "date": "2026-12-04",
         "image": "/images/foodpics-pumpkin-macncheese.webp",
         "title": "Pumpkin Mac'n'Cheese",
