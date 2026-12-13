@@ -1,5 +1,11 @@
 [
     {
+        "date": "2026-12-12",
+        "image": "/images/foodpics-hedgehog-cake.webp",
+        "title": "Spiced cookie hedgehog cake",
+        "type": "vegan"
+    },
+    {
         "date": "2026-12-10",
         "image": "/images/foodpics-black-lime-tofu.webp",
         "title": "Black lime tofu",
