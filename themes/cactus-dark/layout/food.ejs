@@ -44,6 +44,20 @@
           aspect-ratio: 4 / 3;
           overflow: hidden;
           border-radius: 6px;
+          content-visibility: auto;
+        }
+        @supports (animation-timeline: view()) {
+          #food-grid .food-card-frame {
+            content-visibility: hidden;
+            view-timeline-inset: 600px;
+            animation: food-frame-reveal 1ms linear both;
+            animation-timeline: view();
+            animation-range: entry 0px entry 1px;
+          }
+          @keyframes food-frame-reveal {
+            from { content-visibility: hidden; }
+            to { content-visibility: visible; }
+          }
         }
         #food-grid .food-card-frame a {
           display: block;
