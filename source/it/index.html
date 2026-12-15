@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferdinand Mütsch IT-Dienstleistungen – Karlsruhe / Durlach</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text x='50' y='55' font-size='88' text-anchor='middle' dominant-baseline='middle'>💻</text></svg>">
+<meta name="description" content="IT-Support für Privatleute, Vereine und kleine Unternehmen in Karlsruhe / Durlach: PC-Kaufberatung, Datenrettung, Netzwerk, Open-Source-Software, Backups und mehr.">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #1d1f21;        /* body background   (muetsch.io) */
+    --fg: #c9cacc;        /* body text / borders (muetsch.io) */
+    --soft: #999;         /* secondary text    (muetsch.io) */
+    --card: #212326;      /* raised surface    (muetsch.io) */
+    --accent: #2bbc8a;    /* green headings/links (muetsch.io) */
+    --pop: #d480aa;       /* pink hover        (muetsch.io) */
+    --sun: #ccffb6;       /* light green highlight (muetsch.io) */
+    --round: ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 1.1rem/1.6 system-ui, sans-serif; }
+  main, footer, header { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+  p { margin: 1em 0; text-wrap: pretty; }
+  h1, h2, h3 { font-family: var(--round); text-wrap: balance; }
+  h2 { font-size: 1.6rem; margin: 2.8rem 0 1rem; }
+  h2::before { content: "~ "; color: var(--pop); }
+  h3 { font-size: 1.1rem; margin: 0 0 .3rem; }
+  a { color: var(--accent); text-decoration-style: wavy; text-underline-offset: .25em; text-decoration-thickness: 1px; }
+  a:hover { color: var(--pop); }
+  a:focus-visible { outline: 3px solid var(--pop); outline-offset: 3px; }
+
+  header { padding-top: 3rem; }
+  .top { display: flex; align-items: center; gap: 1.2rem; }
+  .avatar { position: relative; flex: none; width: 88px; height: 88px; display: grid; place-items: center; background: var(--sun); color: var(--bg); font: 700 1.6rem var(--round); border-radius: 58% 42% 55% 45% / 48% 58% 42% 52%; transform: rotate(-6deg); box-shadow: 4px 4px 0 var(--fg); }
+  .avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+  h1 { margin: 0; font-size: clamp(1.8rem, 1.2rem + 3vw, 2.6rem); line-height: 1.1; }
+  h1 small { display: block; margin-top: .3rem; font: 1rem system-ui, sans-serif; color: var(--soft); }
+  nav { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: 1.6rem; font-family: var(--round); font-weight: 600; }
+  nav a { color: var(--fg); }
+  nav a:hover { color: var(--pop); }
+
+  .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+  .cards li { position: relative; background: var(--card); border: 2px solid var(--fg); border-radius: 12px; padding: 1rem 1.1rem; box-shadow: 4px 4px 0 var(--fg); transition: transform .15s; }
+  .cards li:nth-child(odd) { transform: rotate(-.6deg); }
+  .cards li:nth-child(even) { transform: rotate(.5deg); }
+  .cards li:hover { transform: rotate(0) translateY(-2px); }
+  .cards p { margin: 0; font-size: 1rem; }
+  .sticker { position: absolute; top: -.8rem; right: .8rem; background: var(--pop); color: var(--bg); font: 700 .8rem var(--round); padding: .15rem .6rem; border-radius: 99px; transform: rotate(3deg); }
+  .aside { margin-top: 1.5rem; padding-left: 1rem; border-left: 4px solid var(--sun); color: var(--soft); font-style: italic; }
+  .mail { font: 600 1.4rem var(--round); }
+
+  footer { margin-top: 4rem; padding-top: 1.2rem; padding-bottom: 3rem; border-top: 2px dashed var(--soft); font-size: 1rem; color: var(--soft); }
+  footer h2 { font-size: 1.2rem; margin: 1.6rem 0 .5rem; }
+  footer h2::before { content: ""; }
+  .ph { background: var(--sun); color: var(--bg); padding: 0 .25em; }
+  .small { text-align: center; margin-top: 2rem; font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="top">
+    <span class="avatar" role="img" aria-label="Foto von Ferdinand Mütsch">FM<img src="avatar.webp" alt=""></span>
+    <h1>Ferdinand Mütsch IT-Dienstleistungen<small>für Privatleute, Vereine und kleine Unternehmen</small></h1>
+  </div>
+  <nav>
+    <a href="#angebote">Angebote</a>
+    <a href="#preise">Preise</a>
+    <a href="mailto:ferdinand@muetsch.io">E-Mail</a>
+    <a href="https://muetsch.io">Blog</a>
+    <a href="https://github.com/muety">GitHub</a>
+    <a href="#impressum">Impressum</a>
+  </nav>
+</header>
+
+<main>
+  <p>Hi, ich bin Ferdinand aus Karlsruhe. Neben meinem Job als Softwareentwickler unterstütze ich Privatleute, Vereine und kleine Unternehmen bei allem, was mit IT, Netzwerken, Daten und KI zu tun hat. Am liebsten persönlich und vor Ort.</p>
+
+  <h2 id="angebote">Wobei ich helfen kann</h2>
+  <ul class="cards">
+    <li>
+      <h3>PC- &amp; Laptop-Kaufberatung</h3>
+      <p>Du weißt nicht, welches Laptop oder welcher PC zu dir passt? Ich helfe bei der Entscheidung, stelle bei Bedarf eine individuelle Konfiguration zusammen und baue den Rechner auf Wunsch auch zusammen.</p>
+    </li>
+    <li>
+      <h3>Datenrettung</h3>
+      <p>Festplatte, SSD, USB-Stick oder SD-Karte aus der Kamera: oft sind die Daten noch da, vor allem wenn sie nur versehentlich gelöscht wurden. Bei gravierenden Hardwaredefekten bin ich der wahrscheinlich der falsche Ansprechpartner, aber in vielen Fällen lassen sich die Urlaubsbilder & Co. auch ohne Hardware-Labor noch retten.</p>
+      <span class="sticker">Bezahlung nur bei Erfolg</span>
+    </li>
+    <li>
+      <h3>Netzwerk &amp; Backups</h3>
+      <p>Heim- oder Firmennetz, VPN, WLAN, Subnetting, Routing, DNS, NAS-Einrichtung und was sonst noch Kabel hat oder funkt. Ich berate gern beim Aufbau und Design des Heim- oder Firmennetzwerks und / oder beim Backup-Komzept für robuste und dauerhafte Datensicherung.</p>
+    </li>
+    <li>
+      <h3>Open-Source-Software</h3>
+      <p>Beratung zu freien Alternativen, zum Beispiel Nextcloud oder Paperless-ngx. Ich helfe beim Umstieg von Microsoft 365 &amp; Co., bei der Migration deiner Daten und beim Server-Setup. Wenn du dich nicht selbst um den Betrieb kümmern willst, übernehme ich auch gerne das Hosting oder verweise an kompetente Partner.</p>
+    </li>
+    <li>
+      <h3>Lokale KI / Local AI</h3>
+      <p>Sprachmodelle (LLMs) wie ChatGPT &amp; Co. müssen nicht zwingend in der US-Cloud laufen. Ich berate dich beim DSGVO-konformen Betrieb auf eigener Infrastruktur und übernehme die Konfiguration – für maximale digitale Souveränität.</p>
+    </li>
+    <li>
+      <h3>Linux-Umstieg</h3>
+      <p>Dein alter Rechner ist zu lahm für Windows 11 oder du hast einfach Lust auf etwas anderes? Ich richte Linux so ein, dass du dich schnell zurechtfindest.</p>
+    </li>
+    <li>
+      <h3>Vereins-IT</h3>
+      <p>Mitgliederdaten, E-Mail, gemeinsame Ablage, Website: ich helfe Vereinen, ihre IT pragmatisch und bezahlbar aufzustellen – idealerweise digital souverän und auf Basis von Open Source Komponenten.</p>
+    </li>
+    <li>
+      <h3>Scripting &amp; Automatisierung</h3>
+      <p>Kleine Tools, Skripte und Automatisierungen nach Maß, damit Routineaufgaben nicht mehr von Hand erledigt werden müssen. Bei Bedarf stehe ich auch für komplexere individuelle Softwareentwicklungsprojekte zur Verfügung.</p>
+    </li>
+  </ul>
+
+  <br>
+  <p class="aside">Dein Anliegen steht nicht dabei? Frag trotzdem. Wenn ich nicht helfen kann, sage ich es ehrlich.</p>
+
+  <h2 id="preise">Und was kostet das?</h2>
+  <p>Das hängt davon ab, was du brauchst. Schreib mir kurz, worum es geht, dann sage ich dir ehrlich, ob und wie ich helfen kann, und wir machen einen fairen Preis aus. Ich arbeite ausschließlich vor Ort in Karlsruhe, Durlach und Umgebung.</p>
+
+  <h2 id="kontakt">Kontakt</h2>
+  <p><a class="mail" href="mailto:ferdinand@muetsch.io">ferdinand@muetsch.io</a></p>
+
+  <h2>Mehr von mir</h2>
+  <ul>
+    <li><a href="https://muetsch.io">muetsch.io</a> (Website &amp; Blog)</li>
+    <li><a href="https://github.com/muety">github.com/muety</a></li>
+  </ul>
+</main>
+
+<footer id="impressum">
+  <h2>Impressum</h2>
+  <p>Angaben gemäß § 5 DDG</p>
+  <p>
+    Ferdinand Mütsch<br>
+    Wachhausstraße 14b<br>
+    76227 Karlsruhe
+  </p>
+  <p>
+    E-Mail: <a href="mailto:ferdinand@muetsch.io">ferdinand@muetsch.io</a><br>
+  </p>
+  <p>Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE411026635</p>
+
+  <h2>Datenschutz</h2>
+  <p>Diese Seite setzt keine Cookies, bindet keine externen Inhalte ein und nutzt weder Tracking noch Analyse-Tools.</p>
+  <p>Gehostet wird sie bei der netcup GmbH. Beim Aufruf legt der Webserver technisch bedingt Zugriffsprotokolle (Log-Files) an. Diese werden ohne personenbezogene Daten gespeichert und nach 30 Tagen gelöscht.</p>
+  <p>Wenn du mir eine E-Mail schreibst, verarbeite ich deine Angaben ausschließlich, um deine Anfrage zu beantworten. Sie werden nicht weitergegeben. Du kannst jederzeit Auskunft, Berichtigung oder Löschung deiner Daten verlangen und dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Schreib dafür einfach an die oben genannte Adresse.</p>
+
+  <p class="small">© 2026 Ferdinand Mütsch</p>
+</footer>
+
+</body>
+</html>
